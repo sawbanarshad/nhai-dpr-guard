@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+data/raw/
+data/uploads/
+rules/data/raw/
+rules/data/uploads/
+data/officer_reviews.json
+data/officer_reviews.json.tmp
+*.xlsx
+*.pdf
+*.kmz
+*.zip
+!outputs/sample_audit_report.xlsx

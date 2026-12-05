@@ -1,0 +1,8 @@
+pymupdf
+pdfplumber
+pandas
+openpyxl
+xlsxwriter
+pyyaml
+streamlit
+plotly

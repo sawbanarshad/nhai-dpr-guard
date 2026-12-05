@@ -1,0 +1,30 @@
+project:
+  name: "NH-753B (GJ/MH Border - Sagbara - Dediapada - Netrang)"
+  terrain: "Plain and Rolling"
+  design_start_m: 116670
+  design_end_m: 172900
+  design_length_m: 56230
+  existing_length_m: 56355
+
+pavement_flexible:
+  source_clause: "Schedule B (Pavement Design) & IRC:37-2018"
+  min_bc_mm: 50
+  min_dbm_mm: 50
+  min_wmm_mm: 250
+  min_gsb_mm: 200
+  min_subgrade_mm: 500
+
+geometry:
+  source_clause: "IRC:SP:84-2019 Cl. 2.9 & IRC:73"
+  max_superelevation_pct: 7.0
+  max_lateral_friction: 0.15
+  ruling_min_radius_m:
+    100: 360.0
+    80: 230.0
+  ruling_gradient_pct: 3.3
+  limiting_gradient_pct: 5.0
+
+structures:
+  source_clause: "IRC:5 & Schedule B Structure Classification"
+  culvert_max_total_span_m: 6.0
+  chainage_match_tolerance_m: 15.0

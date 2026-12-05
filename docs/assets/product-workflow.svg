@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="570" viewBox="0 0 1500 570" role="img" aria-labelledby="title desc">
+  <title id="title">NHAI DPR Guard product walkthrough</title>
+  <desc id="desc">Five-stage DPR review workflow: upload, inventory, validate, officer review, and export, with a human review loop.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f2f7ff"/>
+      <stop offset="1" stop-color="#f8f6ff"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="7" stdDeviation="9" flood-color="#26334d" flood-opacity=".12"/>
+    </filter>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M1 1L11 6L1 11Z" fill="#8493ad"/>
+    </marker>
+    <style>
+      .title{font:700 29px Arial,sans-serif;fill:#17233d}
+      .sub{font:16px Arial,sans-serif;fill:#63718c}
+      .step{font:700 15px Arial,sans-serif;letter-spacing:1px;fill:#fff}
+      .head{font:700 21px Arial,sans-serif;fill:#17233d}
+      .body{font:15px Arial,sans-serif;fill:#53617b}
+      .small{font:700 13px Arial,sans-serif;fill:#34435e}
+    </style>
+  </defs>
+  <rect width="1500" height="570" rx="26" fill="url(#bg)"/>
+  <text x="750" y="58" text-anchor="middle" class="title">From DPR bundle to officer-ready appraisal matrix</text>
+  <text x="750" y="88" text-anchor="middle" class="sub">A transparent, evidence-first workflow. Every machine finding remains subject to expert review.</text>
+
+  <g fill="none" stroke="#8493ad" stroke-width="3" marker-end="url(#arrow)">
+    <path d="M279 276H312"/><path d="M571 276H604"/><path d="M863 276H896"/><path d="M1155 276H1188"/>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="38" y="133" width="241" height="287" rx="20" fill="#fff" stroke="#8d68e8" stroke-width="2"/>
+    <rect x="312" y="133" width="259" height="287" rx="20" fill="#fff" stroke="#3986dc" stroke-width="2"/>
+    <rect x="604" y="133" width="259" height="287" rx="20" fill="#fff" stroke="#20a7a4" stroke-width="2"/>
+    <rect x="896" y="133" width="259" height="287" rx="20" fill="#fff" stroke="#ed8a38" stroke-width="2"/>
+    <rect x="1188" y="133" width="274" height="287" rx="20" fill="#fff" stroke="#dd6b58" stroke-width="2"/>
+  </g>
+
+  <g text-anchor="middle">
+    <circle cx="158" cy="177" r="23" fill="#8054d6"/><text x="158" y="183" class="step">01</text>
+    <text x="158" y="226" class="head">UPLOAD</text>
+    <text x="158" y="253" class="body"><tspan x="158">PDF / XLSX / KMZ</tspan><tspan x="158" dy="22">or one ZIP bundle</tspan></text>
+    <rect x="62" y="318" width="193" height="61" rx="12" fill="#f3efff"/>
+    <text x="158" y="343" class="small"><tspan x="158">Keep source files</tspan><tspan x="158" dy="19">together for review</tspan></text>
+
+    <circle cx="441" cy="177" r="23" fill="#3986dc"/><text x="441" y="183" class="step">02</text>
+    <text x="441" y="226" class="head">INVENTORY</text>
+    <text x="441" y="253" class="body"><tspan x="441">Identify expected</tspan><tspan x="441" dy="22">reports and schedules</tspan></text>
+    <rect x="337" y="318" width="209" height="61" rx="12" fill="#edf5ff"/>
+    <text x="441" y="343" class="small"><tspan x="441">Expose missing inputs</tspan><tspan x="441" dy="19">before appraisal</tspan></text>
+
+    <circle cx="733" cy="177" r="23" fill="#159e9c"/><text x="733" y="183" class="step">03</text>
+    <text x="733" y="226" class="head">VALIDATE</text>
+    <text x="733" y="253" class="body"><tspan x="733">Apply configured checks</tspan><tspan x="733" dy="22">and compare sources</tspan></text>
+    <rect x="629" y="318" width="209" height="61" rx="12" fill="#eaf9f7"/>
+    <text x="733" y="343" class="small"><tspan x="733">Chainage, geometry,</tspan><tspan x="733" dy="19">structures and BOQ</tspan></text>
+
+    <circle cx="1025" cy="177" r="23" fill="#ec8735"/><text x="1025" y="183" class="step">04</text>
+    <text x="1025" y="226" class="head">OFFICER REVIEW</text>
+    <text x="1025" y="253" class="body"><tspan x="1025">Inspect cited evidence</tspan><tspan x="1025" dy="22">and record a decision</tspan></text>
+    <rect x="921" y="318" width="209" height="61" rx="12" fill="#fff5eb"/>
+    <text x="1025" y="343" class="small"><tspan x="1025">Accept / modify /</tspan><tspan x="1025" dy="19">dismiss with remarks</tspan></text>
+
+    <circle cx="1325" cy="177" r="23" fill="#d96855"/><text x="1325" y="183" class="step">05</text>
+    <text x="1325" y="226" class="head">EXPORT</text>
+    <text x="1325" y="253" class="body"><tspan x="1325">Create a structured</tspan><tspan x="1325" dy="22">appraisal matrix</tspan></text>
+    <rect x="1212" y="318" width="226" height="61" rx="12" fill="#fff0ed"/>
+    <text x="1325" y="343" class="small"><tspan x="1325">Excel observations</tspan><tspan x="1325" dy="19">and review summary</tspan></text>
+  </g>
+  <rect x="150" y="461" width="1200" height="65" rx="17" fill="#fff" stroke="#dbe3f0"/>
+  <text x="750" y="487" text-anchor="middle" class="small">REFINE &amp; REVIEW LOOP</text>
+  <text x="750" y="510" text-anchor="middle" class="body">Filter by chainage or severity  →  open source evidence  →  capture expert decision  →  export the reviewed result</text>
+</svg>

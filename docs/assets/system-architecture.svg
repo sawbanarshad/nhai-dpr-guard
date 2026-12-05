@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="790" viewBox="0 0 1500 790" role="img" aria-labelledby="title desc">
+  <title id="title">NHAI DPR Guard system architecture</title>
+  <desc id="desc">One selected, safely staged sample or uploaded DPR dataset feeds parsers, evidence-linked validation, stable findings, and officer review. Decisions are stored per dataset and exported.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f2f7ff"/><stop offset="1" stop-color="#f8f6ff"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#26334d" flood-opacity=".12"/>
+    </filter>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M1 1L11 6L1 11Z" fill="#7586a3"/>
+    </marker>
+    <style>
+      .title{font:700 29px Arial,sans-serif;fill:#17233d}
+      .sub{font:16px Arial,sans-serif;fill:#63718c}
+      .head{font:700 18px Arial,sans-serif;fill:#17233d}
+      .body{font:14px Arial,sans-serif;fill:#53617b}
+      .label{font:700 12px Arial,sans-serif;letter-spacing:1px;fill:#52617d}
+      .flow{fill:none;stroke:#7586a3;stroke-width:3;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1500" height="790" rx="26" fill="url(#bg)"/>
+  <text x="750" y="54" text-anchor="middle" class="title">NHAI DPR Guard — evidence-first system architecture</text>
+  <text x="750" y="83" text-anchor="middle" class="sub">Isolated ingestion, deterministic extraction and configurable checks; no general-purpose LLM invents compliance claims.</text>
+
+  <g class="flow">
+    <path d="M286 263H326"/><path d="M562 263H602"/><path d="M838 263H878"/>
+    <path d="M1114 263H1154"/><path d="M1262 389V465"/>
+    <path d="M1154 571H1114"/><path d="M878 571H838"/>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="42" y="151" width="244" height="224" rx="18" fill="#fff" stroke="#8998b4" stroke-width="2"/>
+    <rect x="326" y="151" width="236" height="224" rx="18" fill="#eaf4ff" stroke="#3986dc" stroke-width="2"/>
+    <rect x="602" y="151" width="236" height="224" rx="18" fill="#eaf9f7" stroke="#20a7a4" stroke-width="2"/>
+    <rect x="878" y="151" width="236" height="224" rx="18" fill="#fff6e9" stroke="#ed9b3a" stroke-width="2"/>
+    <rect x="1154" y="151" width="304" height="238" rx="18" fill="#f2edff" stroke="#8d68e8" stroke-width="2"/>
+    <rect x="1154" y="465" width="304" height="212" rx="18" fill="#fff0ed" stroke="#dd6b58" stroke-width="2"/>
+    <rect x="602" y="465" width="236" height="212" rx="18" fill="#fff" stroke="#8998b4" stroke-width="2"/>
+    <rect x="878" y="465" width="236" height="212" rx="18" fill="#fff" stroke="#8998b4" stroke-width="2"/>
+  </g>
+
+  <g text-anchor="middle">
+    <text x="164" y="188" class="label">INPUT BUNDLE</text>
+    <text x="164" y="224" class="head">DPR sources</text>
+    <text x="164" y="255" class="body"><tspan x="164">PDF reports, schedules, drawings</tspan><tspan x="164" dy="22">XLSX estimates and KMZ alignment</tspan><tspan x="164" dy="22">One selected sample or upload</tspan></text>
+    <text x="164" y="342" class="label">SAFE STAGING · SOURCE COVERAGE</text>
+
+    <text x="444" y="188" class="label">EXTRACTION</text>
+    <text x="444" y="224" class="head">Format parsers</text>
+    <text x="444" y="255" class="body"><tspan x="444">PyMuPDF text/layout</tspan><tspan x="444" dy="22">pandas / openpyxl sheets</tspan><tspan x="444" dy="22">KML inside KMZ</tspan></text>
+    <text x="444" y="342" class="label">NO OCR FALLBACK YET</text>
+
+    <text x="720" y="188" class="label">NORMALIZATION</text>
+    <text x="720" y="224" class="head">Evidence records</text>
+    <text x="720" y="255" class="body"><tspan x="720">Chainage, dimensions, values</tspan><tspan x="720" dy="22">Source file / page / row</tspan><tspan x="720" dy="22">Parsed fields and provenance</tspan></text>
+    <text x="720" y="342" class="label">CONFIDENCE UNCALIBRATED</text>
+
+    <text x="996" y="188" class="label">VALIDATION</text>
+    <text x="996" y="224" class="head">Audit engine</text>
+    <text x="996" y="255" class="body"><tspan x="996">Rule checks from YAML</tspan><tspan x="996" dy="22">Cross-document comparison</tspan><tspan x="996" dy="22">Severity and action mapping</tspan></text>
+    <text x="996" y="342" class="label">RULE-BASED · TRACEABLE</text>
+
+    <text x="1306" y="188" class="label">OFFICER WORKBENCH</text>
+    <text x="1306" y="224" class="head">Streamlit review UI</text>
+    <text x="1306" y="255" class="body"><tspan x="1306">Corridor dashboard and filters</tspan><tspan x="1306" dy="22">Finding inspector and PDF evidence</tspan><tspan x="1306" dy="22">Accept / modify / dismiss</tspan></text>
+    <rect x="1191" y="329" width="230" height="36" rx="10" fill="#fff"/>
+    <text x="1306" y="352" class="label">HUMAN APPROVAL REQUIRED</text>
+
+    <text x="1306" y="503" class="label">PERSISTENCE &amp; OUTPUT</text>
+    <text x="1306" y="539" class="head">Review record + export</text>
+    <text x="1306" y="570" class="body"><tspan x="1306">Append-only per-dataset log</tspan><tspan x="1306" dy="22">Excel matrix with summary sheet</tspan><tspan x="1306" dy="22">Source-linked finding references</tspan></text>
+    <text x="1306" y="647" class="label">LOCAL PROTOTYPE STORAGE</text>
+
+    <text x="720" y="503" class="label">CONFIGURATION</text>
+    <text x="720" y="539" class="head">Configured rules</text>
+    <text x="720" y="570" class="body"><tspan x="720">rules/irc_rules.yaml</tspan><tspan x="720" dy="22">Project thresholds and clauses</tspan><tspan x="720" dy="22">Engineering review needed</tspan></text>
+    <text x="996" y="503" class="label">FINDINGS</text>
+    <text x="996" y="539" class="head">Observation matrix</text>
+    <text x="996" y="570" class="body"><tspan x="996">Evidence, chainage, severity</tspan><tspan x="996" dy="22">Requirement and suggested action</tspan><tspan x="996" dy="22">Stable ID, pending review</tspan></text>
+  </g>
+
+  <path d="M719 465V407H994V390" fill="none" stroke="#20a7a4" stroke-width="2.5" stroke-dasharray="8 7" marker-end="url(#arrow)"/>
+  <text x="855" y="400" text-anchor="middle" class="label">RULES APPLY TO NORMALIZED EVIDENCE</text>
+  <rect x="42" y="714" width="1416" height="42" rx="12" fill="#e4e9f1"/>
+  <text x="750" y="741" text-anchor="middle" class="body">Prototype boundaries: no authentication, OCR service, centralized rule governance, or production persistence claims.</text>
+</svg>
